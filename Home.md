@@ -11,6 +11,8 @@ node parse-stream
 
 This will create a file called ```out.json``` in the current directory. Open it to see the result of parsing the sample dxf mentioned above.
 
+You may also see some [[example output here|Example Output]]
+
 ### How To Contribute
 
 Anyone is welcome to contribute. Simply clone this repository, make your changes and create a pull request.
