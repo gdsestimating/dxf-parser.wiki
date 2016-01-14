@@ -89,7 +89,7 @@ The following is an example demonstrating the structure of the ouput. It's a sho
       }
    },
    "blocks": {
-      "2269": {
+      "*U34": {
          "handle": "2269",
          "ownerHandle": "2268",
          "layer": "0",
